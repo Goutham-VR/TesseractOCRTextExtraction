@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: rgba(0, 0, 0, 0.616);
+        }
+        a {
+            display: block;
+            margin-bottom: 10px;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            width: 250px;
+            text-align: center;
+        }
+        a:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <a href="{% url 'Engine:DetectText' %}">Detect Raw Text</a>
+    <a href="{% url 'Engine:DetectDocument' %}">Detect Document Type Using OCR & Rule Base</a>
+    <a href="{% url 'Engine:TrainDocTypeML' %}">Detect Document Type Using OCR & Basic ML Model</a>
+</body>
+</html>

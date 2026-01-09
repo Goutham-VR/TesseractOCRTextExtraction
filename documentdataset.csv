@@ -1,0 +1,54 @@
+text,label
+government of india aadhaar dob male 1234 5678 9012,Aadhaar
+unique identification authority of india aadhaar,Aadhaar
+income tax department permanent account number abcde1234f,PAN
+pan card income tax department india,PAN
+passport republic of india nationality passport no,Passport
+passport number indian passport,Passport
+driving licence transport department valid till dl no,DrivingLicense
+motor vehicle driving license india,DrivingLicense
+voter id card election commission india voter id number,VoterID
+electors photo identity card epic,VoterID
+ration card public distribution system rations India,RationCard
+ration/pds photo card with number and holder name,RationCard
+nregs job card national rural employment guarantee,NREGSJobCard
+government photo id card issued by psu govt emp,GovtServiceID
+photo id issued by recognized educational institution,EducationID
+arms license india arms licence number,ArmsLicense
+photo bank atm card name and photo,BankATMCard
+photo credit card with holder name,CreditCardPhoto
+pensioner photo id central govt pension,PensionerPhotoCard
+freedom fighter photo identity card govt issued,FreedomFighterPhotoCard
+kisan photo passbook agriculture passbook,KissanPhotoPassbook
+cghs echs photo card health services card,CGHSECHSCard
+address card issued by post department containing name and photo,PostAddressCard
+certificate of identity issued by gazetted officer with photo,GazettedIdentityCert
+disability identity card handicapped certificate,DisabilityIDCard
+bhamashah card rajasthan id,BhamashahCard
+birth certificate registrar births deaths,BirthCert
+marriage certificate registrar official,MarriageCert
+domicile certificate state govt domicile cert,DomicileCert
+st sc obc caste certificate with photo,CasteCertPhoto
+electricity bill 3 months proof of address,ElectricityBill
+water bill last quarter address proof,WaterBill
+telephone landline bill proof of address,TelephoneBill
+property tax receipt city municpal address proof,PropertyTaxReceipt
+bank statement proof of address,BankStatement
+post office passbook address proof,PostOfficePassbook
+signed bank letter with photo address letter,BankLetterPhoto
+company letter with photo and address,CompanyLetterPhoto
+vehicle registration certificate rc no,VehicleRegCert
+transgender third gender identity certificate,TransgenderID
+legal guardianship document child guardianship,GuardianshipDoc
+dcpo certificate cci placement child cert,ChildPlacementCert
+legal resident permit foreigner residence,ResidentPermit
+student id issued by college with photo,StudentIDCard
+employment authorization card govt job,EmploymentAuthCard
+prisoner release identity document,PrisonerIDDoc
+registered sale deed residential address proof,SaleDeed
+lease agreement proof of residency,LeaseAgreement
+registered rent agreement proof of address,RentAgreement
+gas connection bill recent proof address,GasBill
+insurance policy certificate holder address,InsurancePolicy
+registered letter from mp mla tehsildar address,OfficialAddressLetter
+address certificate rural local panchayat issued,RuralAddressCert

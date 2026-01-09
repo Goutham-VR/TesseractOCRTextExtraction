@@ -1,0 +1,7 @@
+Propler
+https://github.com/oschwartz10612/poppler-windows/releases
+Add its bin folder to PATH (same way you added Tesseract).
+
+Tesseract
+https://github.com/UB-Mannheim/tesseract/wiki
+addd to path "C:\Program Files\Tesseract-OCR\"
